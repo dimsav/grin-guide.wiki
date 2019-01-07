@@ -35,6 +35,43 @@ curl https://sh.rustup.rs -sSf | sh
 rustc -V
 ```
 
-# Install the node
+### Package dependencies
 
-# Install the miner
+```
+apt-get install openssl
+apt-get install pkg-config
+apt-get install libssl-dev
+apt-get install libncurses5-dev libncursesw5-dev
+```
+
+## Install the node
+
+```
+cd ~
+git clone https://github.com/mimblewimble/grin.git
+cd grin
+git checkout milestone/testnet1
+cargo build
+```
+
+The executable will be saved at the path /root/grin/target/release/grin
+
+Insert the following line into your /root/.bashrc, and open a new terminal:
+
+```
+export PATH="/root/grin/target/release:$PATH"
+```
+
+Run grin and make sure it works!
+
+- For main net run: grin
+- For testnet run: grin --floonet
+
+## Install the miner
+
+```
+git clone https://github.com/mimblewimble/grin-miner.git
+cd grin-miner
+git submodule update --init
+cargo build
+```
