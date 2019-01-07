@@ -4,7 +4,7 @@ This is a guide for a fresh installation of ubuntu 16.04.
 2. Install the node
 3. Install the miner
 
-## Install all the requirements
+## 1. Install all the requirements
 
 ### Install cmake
 
@@ -44,7 +44,7 @@ apt-get install libssl-dev
 apt-get install libncurses5-dev libncursesw5-dev
 ```
 
-## Install the node
+## 2. Install the node
 
 ```
 cd ~
@@ -67,7 +67,7 @@ Run grin and make sure it works!
 - For main net run: grin
 - For testnet run: grin --floonet
 
-## Install the miner
+## 3. Install the miner
 
 ```
 git clone https://github.com/mimblewimble/grin-miner.git
