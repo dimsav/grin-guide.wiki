@@ -1,6 +1,6 @@
 This is a guide for a fresh installation of ubuntu 16.04.
 
-1. [Install all the requirements](#Install all the requirements)
+1. [Install all the requirements](#install-all-the-requirements)
 2. Install the node
 3. Install the miner
 
