@@ -36,7 +36,6 @@ apt-get install -y clang-3.8
 
 ```
 curl https://sh.rustup.rs -sSf | sh
-rustc -V
 ```
 
 ### Package dependencies
