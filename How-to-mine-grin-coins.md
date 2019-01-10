@@ -52,7 +52,7 @@ To use a specific version (tag), see the list [here](https://github.com/mimblewi
 cd ~
 git clone https://github.com/mimblewimble/grin.git
 cd grin
-git checkout master # see what branch or tag is stable
+git checkout tags/0.5.1 -b 0.5.1
 cargo build
 ```
 
@@ -75,6 +75,7 @@ Run grin and make sure it works!
 git clone https://github.com/mimblewimble/grin-miner.git
 cd grin-miner
 git submodule update --init
+git checkout tags/0.5.1 -b 0.5.1
 cargo build
 ```
 
