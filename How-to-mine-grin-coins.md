@@ -12,8 +12,8 @@ This is a guide for a fresh installation of ubuntu 16.04.
 ```
 cd ~
 apt-get update
-apt-get install build-essential
-apt-get install git
+apt-get install -y build-essential
+apt-get install -y git
 wget https://cmake.org/files/v3.10/cmake-3.10.1.tar.gz
 tar -xzvf cmake-3.10.1.tar.gz
 cd cmake-3.10.1
@@ -26,7 +26,7 @@ make install
 
 ```
 apt-get update
-apt-get install clang-3.8
+apt-get install -y clang-3.8
 ```
 
 ### Install rust
@@ -39,10 +39,10 @@ rustc -V
 ### Package dependencies
 
 ```
-apt-get install openssl
-apt-get install pkg-config
-apt-get install libssl-dev
-apt-get install libncurses5-dev libncursesw5-dev
+apt-get install -y openssl
+apt-get install -y pkg-config
+apt-get install -y libssl-dev
+apt-get install -y libncurses5-dev libncursesw5-dev
 ```
 
 ## 2. Install the node
