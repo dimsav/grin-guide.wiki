@@ -41,10 +41,7 @@ curl https://sh.rustup.rs -sSf | sh
 ### Package dependencies
 
 ```
-apt-get install -y openssl
-apt-get install -y pkg-config
-apt-get install -y libssl-dev
-apt-get install -y libncurses5-dev libncursesw5-dev
+apt-get install -y openssl pkg-config libssl-dev libncurses5-dev libncursesw5-dev
 ```
 
 ## 2. Install the node
