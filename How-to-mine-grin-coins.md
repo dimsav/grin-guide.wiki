@@ -3,7 +3,7 @@ This is a guide for a fresh installation of ubuntu 16.04.
 1. [Install all the requirements](#1-install-all-the-requirements)
 2. [Install the node](#2-install-the-node)
 3. [Install the miner](#3-install-the-miner)
-4. [Source](#source)
+4. [Links](#links)
 
 ## 1. Install all the requirements
 
@@ -79,8 +79,9 @@ git checkout tags/0.5.1 -b 0.5.1
 cargo build
 ```
 
-## Source
+## Links
 
+- [Official docs](https://github.com/mimblewimble/docs/wiki)
 - https://www.grin-forum.org/t/how-to-mine-cuckoo-30-in-grin-help-us-test-and-collect-stats/152
 - https://github.com/mimblewimble/docs/wiki/How-to-use-grin
 - (old but helpful) https://howtomine.co/2018/01/11/how-to-mine-grin-testnet/
