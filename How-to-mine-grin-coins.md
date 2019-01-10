@@ -20,6 +20,9 @@ cd cmake-3.10.1
 ./bootstrap
 make
 make install
+cd ..
+rm cmake-3.10.1.tar.gz
+rm -rf cmake-3.10.1
 ```
 
 ### Install clang
