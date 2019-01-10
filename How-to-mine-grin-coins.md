@@ -46,11 +46,13 @@ apt-get install -y openssl pkg-config libssl-dev libncurses5-dev libncursesw5-de
 
 ## 2. Install the node
 
+To use a specific version (tag), see the list [here](https://github.com/mimblewimble/grin/releases).
+
 ```
 cd ~
 git clone https://github.com/mimblewimble/grin.git
 cd grin
-git checkout milestone/testnet1
+git checkout master # see what branch or tag is stable
 cargo build
 ```
 
