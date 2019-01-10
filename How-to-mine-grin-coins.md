@@ -102,6 +102,28 @@ git checkout tags/0.5.1 -b 0.5.1
 cargo build
 ```
 
+### Add to path
+
+```
+export PATH="/root/code/grin-miner/target/debug:$PATH"
+```
+
+### Make the miner directory and config
+
+```
+cd ~
+mkdir miner-1
+cd ~/code/grin-miner
+cp grin-miner.toml  ~/miner-1
+```
+
+### Run the miner
+
+```
+cd ~/miner-1
+grin-miner 
+```
+
 ## Links
 
 - [Official docs](https://github.com/mimblewimble/docs/wiki)
