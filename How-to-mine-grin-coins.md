@@ -46,32 +46,55 @@ apt-get install -y openssl pkg-config libssl-dev libncurses5-dev libncursesw5-de
 
 ## 2. Install the node
 
-To use a specific version (tag), see the list [here](https://github.com/mimblewimble/grin/releases).
+### Create the code directory
 
 ```
 cd ~
+mkdir code
+```
+
+To use a specific version (tag), see the list [here](https://github.com/mimblewimble/grin/releases).
+
+```
+cd ~/code
 git clone https://github.com/mimblewimble/grin.git
 cd grin
 git checkout tags/0.5.1 -b 0.5.1
 cargo build
 ```
 
-The executable will be saved at the path /root/grin/target/release/grin
+The executable will be saved at the path /root/grin/target/debug/grin
+
+### Create the node project and config
+
+```
+cd ~
+mkdir node-1
+cd node-1
+~/grin/target/debug/grin --floonet server config
+```
+
+### Add to path
 
 Insert the following line into your /root/.bashrc, and open a new terminal:
 
 ```
-export PATH="/root/grin/target/release:$PATH"
+export PATH="/root/code/grin/target/debug:$PATH"
 ```
 
-Run grin and make sure it works!
+### Run the node
 
-- For main net run: grin
-- For testnet run: grin --floonet
+Make sure you've added the dir into the path as mentioned above.
+
+```
+cd ~/node-1
+grin --floonet
+```
 
 ## 3. Install the miner
 
 ```
+cd ~/code
 git clone https://github.com/mimblewimble/grin-miner.git
 cd grin-miner
 git submodule update --init
