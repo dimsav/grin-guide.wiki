@@ -80,6 +80,24 @@ cd node-1
 echo 'export PATH="/root/code/grin/target/release:$PATH"' >> ~/.bashrc
 ```
 
+### Edit the node (server) config
+
+Change `enable_stratum_server = false` to `enable_stratum_server = true`
+
+### Setup a wallet 
+
+```
+cd ~/node-1
+grin --floonet wallet init
+```
+
+### Run the wallet listener
+
+```
+cd ~/node-1
+grin --floonet wallet listen
+```
+
 ### Run the node in the background
 
 ```
@@ -87,15 +105,7 @@ cd ~/node-1
 nohup grin --floonet
 ```
 
-## 3. Install the wallet
-
-```
-mkdir ~/wallet-1
-
-```
-
-
-## 4. Install the miner
+## 3. Install the miner
 
 ```
 cd ~/code
