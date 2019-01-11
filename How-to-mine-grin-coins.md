@@ -94,18 +94,18 @@ cd ~/node-1
 grin --floonet wallet init
 ```
 
-### Run the wallet listener
+### Run the wallet listener in the background
 
 ```
 cd ~/node-1
-grin --floonet wallet listen
+nohup grin --floonet wallet -p my_password listen &
 ```
 
 ### Run the node in the background
 
 ```
 cd ~/node-1
-nohup grin --floonet
+nohup grin --floonet &
 ```
 
 ## 3. Install the miner
@@ -147,11 +147,11 @@ stratum_server_addr = "127.0.0.1:13416" # make sure the port is right
 ```
 
 
-### Run the miner
+### Run the miner in the background
 
 ```
 cd ~/miner-1
-grin-miner 
+nohup grin-miner &
 ```
 
 ## Links
