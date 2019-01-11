@@ -63,7 +63,7 @@ git checkout tags/0.5.1 -b 0.5.1
 cargo build --release
 ```
 
-The executable will be saved at the path /root/grin/target/debug/grin
+The executable will be saved at the path /root/grin/target/release/grin
 
 ### Create the node project and config
 
@@ -71,27 +71,31 @@ The executable will be saved at the path /root/grin/target/debug/grin
 cd ~
 mkdir node-1
 cd node-1
-~/grin/target/debug/grin --floonet server config
+~/grin/target/release/grin --floonet server config
 ```
 
 ### Add to path
 
-Insert the following line into your /root/.bashrc, and open a new terminal:
-
 ```
-export PATH="/root/code/grin/target/debug:$PATH"
+echo 'export PATH="/root/code/grin/target/release:$PATH"' >> ~/.bashrc
 ```
 
 ### Run the node
-
-Make sure you've added the dir into the path as mentioned above.
 
 ```
 cd ~/node-1
 grin --floonet
 ```
 
-## 3. Install the miner
+## 3. Install the wallet
+
+```
+mkdir ~/wallet-1
+
+```
+
+
+## 4. Install the miner
 
 ```
 cd ~/code
@@ -105,7 +109,7 @@ cargo build --release
 ### Add to path
 
 ```
-export PATH="/root/code/grin-miner/target/debug:$PATH"
+echo 'export PATH="/root/code/grin-miner/target/release:$PATH"' >> ~/.bashrc
 ```
 
 ### Make the miner directory and config
@@ -130,3 +134,4 @@ grin-miner
 - https://www.grin-forum.org/t/how-to-mine-cuckoo-30-in-grin-help-us-test-and-collect-stats/152
 - https://github.com/mimblewimble/docs/wiki/How-to-use-grin
 - (old but helpful) https://howtomine.co/2018/01/11/how-to-mine-grin-testnet/
+- [Learn rust tutorial](https://zsiciarz.github.io/24daysofrust/)
