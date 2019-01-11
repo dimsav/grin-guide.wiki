@@ -82,7 +82,10 @@ echo 'export PATH="/root/code/grin/target/release:$PATH"' >> ~/.bashrc
 
 ### Edit the node (server) config
 
-Change `enable_stratum_server = false` to `enable_stratum_server = true`
+```
+run_tui = false
+enable_stratum_server = true
+```
 
 ### Setup a wallet 
 
@@ -130,6 +133,19 @@ mkdir miner-1
 cd ~/code/grin-miner
 cp grin-miner.toml  ~/miner-1
 ```
+
+### Update the config
+
+```
+cd ~/miner-1
+vim grin-miner.toml
+```
+
+```
+run_tui = false
+stratum_server_addr = "127.0.0.1:13416" # make sure the port is right
+```
+
 
 ### Run the miner
 
