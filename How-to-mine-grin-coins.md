@@ -80,11 +80,11 @@ cd node-1
 echo 'export PATH="/root/code/grin/target/release:$PATH"' >> ~/.bashrc
 ```
 
-### Run the node
+### Run the node in the background
 
 ```
 cd ~/node-1
-grin --floonet
+nohup grin --floonet
 ```
 
 ## 3. Install the wallet
