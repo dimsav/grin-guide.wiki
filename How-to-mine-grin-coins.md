@@ -60,7 +60,7 @@ cd ~/code
 git clone https://github.com/mimblewimble/grin.git
 cd grin
 git checkout tags/0.5.1 -b 0.5.1
-cargo build
+cargo build --release
 ```
 
 The executable will be saved at the path /root/grin/target/debug/grin
@@ -99,7 +99,7 @@ git clone https://github.com/mimblewimble/grin-miner.git
 cd grin-miner
 git submodule update --init
 git checkout tags/0.5.1 -b 0.5.1
-cargo build
+cargo build --release
 ```
 
 ### Add to path
