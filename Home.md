@@ -7,10 +7,6 @@ This is a guide for a fresh installation of ubuntu 16.04.
 
 ## 1. Install all the requirements
 
-```
-apt-get update
-```
-
 ### Install the cude (gpu) drivers
 
 [Instructions](https://github.com/dimsav/grin-guide/wiki/Install-nvidia-driver-(cuda))
