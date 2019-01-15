@@ -11,15 +11,10 @@ apt-get update
 apt-get install cuda
 ```
 
-### Add dir to path
+### Add dir to path and reboot
 
 ```
 echo 'export PATH="/usr/local/cuda/bin:$PATH"' >> ~/.bashrc
-```
-
-### Reboot
-
-```
 reboot
 ```
 
@@ -28,5 +23,3 @@ reboot
 ```
 nvcc --version
 ```
-
-We should the version
