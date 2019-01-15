@@ -120,8 +120,13 @@ nohup grin --floonet &
 
 ```
 cd ~/grin
-wget https://github.com/mimblewimble/grin-miner/releases/download/v0.5.2/grin-miner-v0.5.2-478277646-osx.tgz
-tar zxvf grin-miner-v0.5.2-478277646-osx.tgz
+wget https://github.com/mimblewimble/grin-miner/releases/download/v0.5.2/grin-miner-v0.5.2-478277645-linux-amd64.tgz
+tar zxvf grin-miner-v0.5.2-478277645-linux-amd64.tgz
+rm grin-miner-v0.5.2-478277645-linux-amd64.tgz
+cd grin-miner-v0.5.2
+mv * ../
+cd ..
+rm -rf grin-miner-v0.5.2
 ```
 
 ### Update the config
@@ -132,7 +137,34 @@ vim ~/grin/grin-miner.toml
 
 ```
 run_tui = false
-stratum_server_addr = "127.0.0.1:13416" # make sure the port is right
+```
+
+### Setup miner for grinmint.com
+
+```
+stratum_server_addr = "eu-west-stratum.grinmint.com:4416"
+stratum_server_login = "zipppp@gmail.com/minerX"
+stratum_server_tls_enabled = true
+```
+
+### Update the miner cpu and gpu settings
+
+Comment the lines
+
+```
+#[[mining.miner_plugin_config]]
+#plugin_name = "cuckaroo_cpu_compat_29"
+#[mining.miner_plugin_config.parameters]
+#nthreads = 1
+```
+
+Uncomment the lines
+
+```
+[[mining.miner_plugin_config]]
+plugin_name = "cuckaroo_cpu_avx2_29"
+[mining.miner_plugin_config.parameters]
+nthreads = 4
 ```
 
 ### Run the miner in the background
