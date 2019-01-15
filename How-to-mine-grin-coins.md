@@ -46,38 +46,24 @@ apt-get install -y openssl pkg-config libssl-dev libncurses5-dev libncursesw5-de
 
 ## 2. Install the node
 
-### Create the code directory
+### Create the grin directory
 
 ```
 cd ~
-mkdir code
+mkdir grin
 ```
 
-To use a specific version (tag), see the list [here](https://github.com/mimblewimble/grin/releases).
+### Download the binary
 
 ```
-cd ~/code
-git clone https://github.com/mimblewimble/grin.git
-cd grin
-git checkout tags/0.5.1 -b 0.5.1
-cargo build --release
-```
-
-The executable will be saved at the path /root/grin/target/release/grin
-
-### Create the node project and config
-
-```
-cd ~
-mkdir node-1
-cd node-1
-~/grin/target/release/grin --floonet server config
+wget https://github.com/mimblewimble/grin/releases/download/v0.5.2/grin-v0.5.2-478131988-linux-amd64.tgz
+tar zxvf grin-v0.5.2-478131988-linux-amd64.tgz
 ```
 
 ### Add to path
 
 ```
-echo 'export PATH="/root/code/grin/target/release:$PATH"' >> ~/.bashrc
+echo 'export PATH="/root/grin:$PATH"' >> ~/.bashrc
 ```
 
 ### Edit the node (server) config
@@ -111,34 +97,15 @@ nohup grin --floonet &
 ## 3. Install the miner
 
 ```
-cd ~/code
-git clone https://github.com/mimblewimble/grin-miner.git
-cd grin-miner
-git submodule update --init
-git checkout tags/0.5.1 -b 0.5.1
-cargo build --release
-```
-
-### Add to path
-
-```
-echo 'export PATH="/root/code/grin-miner/target/release:$PATH"' >> ~/.bashrc
-```
-
-### Make the miner directory and config
-
-```
-cd ~
-mkdir miner-1
-cd ~/code/grin-miner
-cp grin-miner.toml  ~/miner-1
+cd ~/grin
+wget https://github.com/mimblewimble/grin-miner/releases/download/v0.5.2/grin-miner-v0.5.2-478277646-osx.tgz
+tar zxvf grin-miner-v0.5.2-478277646-osx.tgz
 ```
 
 ### Update the config
 
 ```
-cd ~/miner-1
-vim grin-miner.toml
+vim ~/grin/grin-miner.toml
 ```
 
 ```
@@ -146,11 +113,10 @@ run_tui = false
 stratum_server_addr = "127.0.0.1:13416" # make sure the port is right
 ```
 
-
 ### Run the miner in the background
 
 ```
-cd ~/miner-1
+cd ~/grin
 nohup grin-miner &
 ```
 
