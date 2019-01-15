@@ -137,6 +137,7 @@ vim ~/grin/grin-miner.toml
 
 ```
 run_tui = false
+file_log_level = "Info"
 ```
 
 ### Setup miner for grinmint.com
