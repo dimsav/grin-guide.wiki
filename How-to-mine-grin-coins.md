@@ -182,7 +182,7 @@ cpuload = 1
 
 ```
 cd ~/grin
-nohup grin-miner &
+nohup grin-miner >/dev/null 2>&1 &
 ```
 
 ## Links
