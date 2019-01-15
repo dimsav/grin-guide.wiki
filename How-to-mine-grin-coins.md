@@ -167,6 +167,16 @@ plugin_name = "cuckaroo_cpu_avx2_29"
 nthreads = 4
 ```
 
+Uncomment the lines
+
+```
+[[mining.miner_plugin_config]]
+plugin_name = "cuckaroo_cuda_29"
+[mining.miner_plugin_config.parameters]
+device = 0
+cpuload = 1
+```
+
 ### Run the miner in the background
 
 ```
