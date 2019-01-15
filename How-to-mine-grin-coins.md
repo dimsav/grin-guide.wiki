@@ -58,6 +58,7 @@ mkdir grin
 ```
 wget https://github.com/mimblewimble/grin/releases/download/v0.5.2/grin-v0.5.2-478131988-linux-amd64.tgz
 tar zxvf grin-v0.5.2-478131988-linux-amd64.tgz
+rm grin-v0.5.2-478131988-linux-amd64.tgz
 ```
 
 ### Add to path
