@@ -61,13 +61,27 @@ tar zxvf grin-v0.5.2-478131988-linux-amd64.tgz
 rm grin-v0.5.2-478131988-linux-amd64.tgz
 ```
 
-### Add to path
+### Add to path and restart the terminal
 
 ```
 echo 'export PATH="/root/grin:$PATH"' >> ~/.bashrc
+exit
 ```
 
-### Edit the node (server) config
+### Create the node (server) config
+
+```
+cd ~/grin
+grin --floonet
+```
+
+### Update the node (server) config
+
+```
+vim ~/.grin/floo/grin-server.toml
+```
+
+Do these changes
 
 ```
 run_tui = false
@@ -81,10 +95,17 @@ cd ~/node-1
 grin --floonet wallet init
 ```
 
+### Initialize a wallet
+
+```
+cd ~/grin
+grin --floonet wallet init
+```
+
 ### Run the wallet listener in the background
 
 ```
-cd ~/node-1
+cd ~/grin
 nohup grin --floonet wallet -p my_password listen &
 ```
 
